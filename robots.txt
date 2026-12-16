@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://facedragonflypanel.github.io/fortnite-doomsday-faction-tracker-2/sitemap.xml
